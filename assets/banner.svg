@@ -90,7 +90,7 @@
     <text x="128" y="88" fill="#DDD6FE" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">UNOFFICIAL NEBULA CLIENT</text>
 
     <text x="84" y="206" fill="#FFFFFF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-2.5">Better Nebula</text>
-    <text x="90" y="258" fill="#C4B5FD" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500">Cloud gaming with fewer bugs and more control.</text>
+    <text x="90" y="258" fill="#C4B5FD" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500">A more polished cloud gaming experience.</text>
 
     <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
       <rect x="90" y="304" width="140" height="34" rx="17" fill="url(#pill)"/>

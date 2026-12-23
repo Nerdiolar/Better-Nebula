@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Better Nebula - Cloud gaming with fewer bugs and more control" width="100%">
+  <img src="assets/banner.svg" alt="Better Nebula - A more polished cloud gaming experience" width="100%">
 </div>
 
 <div align="center">
 
-**An unofficial community project with modified Nebula Cloud Gaming clients for Windows and Android.**
+**An unofficial community project with Nebula Cloud Gaming clients for Windows and Android, built for a better experience.**
 
 [![Windows 9.4.0](https://img.shields.io/badge/Windows-9.4.0-7C3AED?style=for-the-badge&labelColor=1E1033)](#downloads)
 [![Android 0.31.0](https://img.shields.io/badge/Android-0.31.0-7C3AED?style=for-the-badge&logo=android&logoColor=white&labelColor=1E1033)](#downloads)

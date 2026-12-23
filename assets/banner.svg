@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Better Nebula">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070512"/>
+      <stop offset="0.55" stop-color="#140A31"/>
+      <stop offset="1" stop-color="#2A125C"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.78" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.12" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#D946EF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#D946EF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.55" cy="0.05" r="0.45">
+      <stop offset="0" stop-color="#4F46E5" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planet" x1="0.15" y1="0.1" x2="0.85" y2="0.95">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset="0.35" stop-color="#8B5CF6"/>
+      <stop offset="0.75" stop-color="#5B21B6"/>
+      <stop offset="1" stop-color="#2E1065"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#DDD6FE" stop-opacity="0.9"/>
+      <stop offset="0.75" stop-color="#C084FC" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.3" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <clipPath id="card">
+      <rect width="1280" height="420" rx="32"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect width="1280" height="420" fill="url(#glowA)"/>
+    <rect width="1280" height="420" fill="url(#glowB)"/>
+    <rect width="1280" height="420" fill="url(#glowC)"/>
+
+    <g fill="#FFFFFF">
+      <circle cx="132" cy="52" r="1.6" opacity="0.7"/>
+      <circle cx="248" cy="118" r="1.1" opacity="0.5"/>
+      <circle cx="356" cy="38" r="1.8" opacity="0.8"/>
+      <circle cx="470" cy="92" r="1.1" opacity="0.45"/>
+      <circle cx="586" cy="44" r="1.4" opacity="0.65"/>
+      <circle cx="702" cy="126" r="1.2" opacity="0.5"/>
+      <circle cx="808" cy="66" r="1.9" opacity="0.75"/>
+      <circle cx="942" cy="34" r="1.2" opacity="0.5"/>
+      <circle cx="1146" cy="58" r="1.7" opacity="0.7"/>
+      <circle cx="1214" cy="128" r="1.1" opacity="0.45"/>
+      <circle cx="64" cy="176" r="1.2" opacity="0.5"/>
+      <circle cx="716" cy="286" r="1.3" opacity="0.5"/>
+      <circle cx="884" cy="386" r="1.6" opacity="0.55"/>
+      <circle cx="1094" cy="384" r="1.2" opacity="0.45"/>
+      <circle cx="1220" cy="318" r="1.5" opacity="0.6"/>
+      <circle cx="520" cy="252" r="1.1" opacity="0.4"/>
+      <circle cx="292" cy="376" r="1.4" opacity="0.45"/>
+      <circle cx="163" cy="300" r="1" opacity="0.35"/>
+    </g>
+
+    <g transform="translate(1044 214) rotate(-20)">
+      <ellipse cx="0" cy="0" rx="196" ry="52" fill="none" stroke="url(#ring)" stroke-width="3"/>
+      <ellipse cx="0" cy="0" rx="162" ry="38" fill="none" stroke="#C4B5FD" stroke-opacity="0.28" stroke-width="1.5"/>
+    </g>
+    <circle cx="1044" cy="214" r="112" fill="url(#planet)"/>
+    <circle cx="1044" cy="214" r="112" fill="url(#shine)"/>
+    <path d="M952 276c44 28 102 40 164 32-38 26-92 38-142 22-48-15-82-48-96-88 18 14 44 26 74 34z" fill="#2E1065" opacity="0.55"/>
+    <g transform="translate(1044 214) rotate(-20)">
+      <path d="M-196 0a196 52 0 0 0 392 0" fill="none" stroke="url(#ring)" stroke-width="4" opacity="0.95"/>
+      <circle cx="152" cy="34" r="7" fill="#EDE9FE" filter="url(#soft)"/>
+      <circle cx="152" cy="34" r="4" fill="#FFFFFF"/>
+    </g>
+
+    <rect x="88" y="64" width="272" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="112" cy="83" r="4.5" fill="#A78BFA"/>
+    <text x="128" y="88" fill="#DDD6FE" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">UNOFFICIAL NEBULA CLIENT</text>
+
+    <text x="84" y="206" fill="#FFFFFF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-2.5">Better Nebula</text>
+    <text x="90" y="258" fill="#C4B5FD" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500">Cloud gaming with fewer bugs and more control.</text>
+
+    <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+      <rect x="90" y="304" width="104" height="34" rx="17" fill="url(#pill)"/>
+      <text x="142" y="326" fill="#FFFFFF" text-anchor="middle">Android</text>
+      <rect x="204" y="304" width="102" height="34" rx="17" fill="url(#pill)"/>
+      <text x="255" y="326" fill="#FFFFFF" text-anchor="middle">Windows</text>
+      <rect x="316" y="304" width="132" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+      <text x="382" y="326" fill="#DDD6FE" text-anchor="middle">Beta 1.5.5</text>
+    </g>
+
+    <text x="1192" y="384" fill="#A5B4FC" fill-opacity="0.75" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="end">github.com/Nerdiolar/Better-Nebula</text>
+  </g>
+  <rect x="1" y="1" width="1278" height="418" rx="31" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
+</svg>

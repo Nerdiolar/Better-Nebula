@@ -1,21 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Better Nebula logo">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Better Nebula mark">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A0618"/>
-      <stop offset="0.55" stop-color="#1A0C3A"/>
-      <stop offset="1" stop-color="#321566"/>
-    </linearGradient>
     <radialGradient id="glowA" cx="0.72" cy="0.28" r="0.65">
-      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.70"/>
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowB" cx="0.22" cy="0.82" r="0.6">
-      <stop offset="0" stop-color="#E879F9" stop-opacity="0.35"/>
+      <stop offset="0" stop-color="#E879F9" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#D946EF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowC" cx="0.45" cy="0.45" r="0.35">
-      <stop offset="0" stop-color="#C4B5FD" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="planet" x1="0.18" y1="0.12" x2="0.85" y2="0.92">
       <stop offset="0" stop-color="#DDD6FE"/>
@@ -55,78 +46,33 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <clipPath id="icon">
-      <rect width="512" height="512" rx="112"/>
-    </clipPath>
   </defs>
-
-  <g clip-path="url(#icon)">
-    <!-- background -->
-    <rect width="512" height="512" fill="url(#bg)"/>
-    <rect width="512" height="512" fill="url(#glowA)"/>
-    <rect width="512" height="512" fill="url(#glowB)"/>
-    <rect width="512" height="512" fill="url(#glowC)"/>
-
-    <!-- stars -->
-    <g fill="#FFFFFF">
-      <circle cx="78" cy="84" r="2.4" opacity="0.9"/>
-      <circle cx="132" cy="142" r="1.6" opacity="0.6"/>
-      <circle cx="418" cy="92" r="2.2" opacity="0.85"/>
-      <circle cx="456" cy="168" r="1.5" opacity="0.55"/>
-      <circle cx="92" cy="392" r="2.0" opacity="0.7"/>
-      <circle cx="154" cy="438" r="1.4" opacity="0.5"/>
-      <circle cx="398" cy="410" r="2.3" opacity="0.8"/>
-      <circle cx="442" cy="346" r="1.5" opacity="0.55"/>
-      <circle cx="66" cy="250" r="1.6" opacity="0.6"/>
-      <circle cx="462" cy="266" r="1.8" opacity="0.65"/>
-      <circle cx="246" cy="62" r="1.5" opacity="0.5"/>
-      <circle cx="286" cy="458" r="1.7" opacity="0.55"/>
-      <!-- tiny sparkles -->
-      <g opacity="0.85">
-        <path d="M382 124l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#EDE9FE"/>
-      </g>
-      <g opacity="0.65">
-        <path d="M118 332l2.2 6 6 2.2-6 2.2-2.2 6-2.2-6-6-2.2 6-2.2z" fill="#DDD6FE"/>
-      </g>
-    </g>
-
-    <!-- subtle nebula cloud behind planet -->
-    <g filter="url(#softGlow)" opacity="0.35">
-      <ellipse cx="236" cy="272" rx="150" ry="52" fill="#7C3AED"/>
-      <ellipse cx="300" cy="250" rx="90" ry="38" fill="#A855F7"/>
-    </g>
-
-    <!-- back ring -->
-    <g transform="translate(256 258) rotate(-24)">
-      <ellipse cx="0" cy="0" rx="210" ry="58" fill="none" stroke="url(#ring2)" stroke-width="2.5"/>
-      <ellipse cx="0" cy="0" rx="188" ry="50" fill="none" stroke="url(#ring)" stroke-width="5" opacity="0.95"/>
-    </g>
-
-    <!-- planet -->
-    <circle cx="256" cy="250" r="118" fill="url(#planet)"/>
-    <circle cx="256" cy="250" r="118" fill="url(#shine)"/>
-    <!-- planet shadow/detail -->
-    <path d="M160 312c40 34 102 48 166 34-34 30-86 46-140 30-52-16-92-52-106-96 18 14 46 26 80 32z" fill="#2E1065" opacity="0.45"/>
-    <ellipse cx="210" cy="214" rx="56" ry="18" fill="#FFFFFF" opacity="0.07" transform="rotate(-20 210 214)"/>
-    <!-- small surface marks -->
-    <circle cx="304" cy="286" r="16" fill="#2E1065" opacity="0.12"/>
-    <circle cx="326" cy="228" r="10" fill="#2E1065" opacity="0.10"/>
-    <circle cx="218" cy="318" r="12" fill="#2E1065" opacity="0.10"/>
-
-    <!-- front ring (over planet bottom) -->
-    <g transform="translate(256 258) rotate(-24)">
-      <path d="M-188 0a188 50 0 0 0 376 0" fill="none" stroke="url(#ring)" stroke-width="6" opacity="1"/>
-      <path d="M-210 0a210 58 0 0 0 420 0" fill="none" stroke="url(#ring2)" stroke-width="2.5"/>
-      <!-- ring highlight dot -->
-      <circle cx="150" cy="36" r="8" fill="#F5F3FF" filter="url(#glow)"/>
-      <circle cx="150" cy="36" r="4.5" fill="#FFFFFF"/>
-    </g>
-
-    <!-- outer sparkle accent -->
-    <circle cx="414" cy="156" r="5" fill="#FFFFFF" opacity="0.18"/>
-    <circle cx="414" cy="156" r="2.5" fill="#FFFFFF" opacity="0.85"/>
+  <rect width="512" height="512" fill="none"/>
+  <ellipse cx="256" cy="260" rx="210" ry="120" fill="url(#glowA)"/>
+  <ellipse cx="220" cy="300" rx="150" ry="70" fill="url(#glowB)"/>
+  <g filter="url(#softGlow)" opacity="0.28">
+    <ellipse cx="236" cy="272" rx="150" ry="52" fill="#7C3AED"/>
   </g>
-
-  <!-- subtle border -->
-  <rect x="2" y="2" width="508" height="508" rx="110" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="4"/>
+  <g transform="translate(256 258) rotate(-24)">
+    <ellipse cx="0" cy="0" rx="210" ry="58" fill="none" stroke="url(#ring2)" stroke-width="2.5"/>
+    <ellipse cx="0" cy="0" rx="188" ry="50" fill="none" stroke="url(#ring)" stroke-width="5" opacity="0.95"/>
+  </g>
+  <circle cx="256" cy="250" r="118" fill="url(#planet)"/>
+  <circle cx="256" cy="250" r="118" fill="url(#shine)"/>
+  <path d="M160 312c40 34 102 48 166 34-34 30-86 46-140 30-52-16-92-52-106-96 18 14 46 26 80 32z" fill="#2E1065" opacity="0.45"/>
+  <ellipse cx="210" cy="214" rx="56" ry="18" fill="#FFFFFF" opacity="0.07" transform="rotate(-20 210 214)"/>
+  <circle cx="304" cy="286" r="16" fill="#2E1065" opacity="0.12"/>
+  <circle cx="326" cy="228" r="10" fill="#2E1065" opacity="0.10"/>
+  <g transform="translate(256 258) rotate(-24)">
+    <path d="M-188 0a188 50 0 0 0 376 0" fill="none" stroke="url(#ring)" stroke-width="6"/>
+    <circle cx="150" cy="36" r="8" fill="#F5F3FF" filter="url(#glow)"/>
+    <circle cx="150" cy="36" r="4.5" fill="#FFFFFF"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="78" cy="84" r="2.4" opacity="0.9"/>
+    <circle cx="418" cy="92" r="2.2" opacity="0.85"/>
+    <circle cx="442" cy="346" r="1.5" opacity="0.55"/>
+    <circle cx="92" cy="392" r="2.0" opacity="0.7"/>
+    <path d="M412 124l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#EDE9FE" opacity="0.85"/>
+  </g>
 </svg>

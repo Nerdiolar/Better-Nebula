@@ -40,7 +40,11 @@ This release brings the final PC **9.5.0** build and the final Android **0.35.0*
 - Final Android builds for both **arm64-v8a** and **armeabi-v7a** devices.
 
 <div align="center">
-  <img src="assets/android-preview.png" alt="Better Nebula Android preview" width="100%">
+  <img src="assets/windows-preview.png" alt="Better Nebula Windows 9.5.0 preview" width="100%">
+</div>
+
+<div align="center">
+  <img src="assets/android-preview.png" alt="Better Nebula Android 0.35.0 preview" width="100%">
 </div>
 
 ## Downloads

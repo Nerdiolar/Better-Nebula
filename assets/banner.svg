@@ -139,4 +139,50 @@
     <text x="1192" y="384" fill="#A5B4FC" fill-opacity="0.75" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="end">github.com/Nerdiolar/Better-Nebula</text>
   </g>
   <rect x="1" y="1" width="1278" height="418" rx="31" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
+</svg<!-- mark (planet + ring) -->
+    <g transform="translate(790 -48) scale(0.92)">
+      <g filter="url(#softGlow)" opacity="0.35">
+        <ellipse cx="236" cy="272" rx="150" ry="52" fill="#7C3AED"/>
+        <ellipse cx="300" cy="250" rx="90" ry="38" fill="#A855F7"/>
+      </g>
+      <g transform="translate(256 258) rotate(-24)">
+        <ellipse cx="0" cy="0" rx="210" ry="58" fill="none" stroke="url(#ring2)" stroke-width="2.5"/>
+        <ellipse cx="0" cy="0" rx="188" ry="50" fill="none" stroke="url(#ring)" stroke-width="5" opacity="0.95"/>
+      </g>
+      <circle cx="256" cy="250" r="118" fill="url(#planet)"/>
+      <circle cx="256" cy="250" r="118" fill="url(#shine)"/>
+      <path d="M160 312c40 34 102 48 166 34-34 30-86 46-140 30-52-16-92-52-106-96 18 14 46 26 80 32z" fill="#2E1065" opacity="0.45"/>
+      <ellipse cx="210" cy="214" rx="56" ry="18" fill="#FFFFFF" opacity="0.07" transform="rotate(-20 210 214)"/>
+      <circle cx="304" cy="286" r="16" fill="#2E1065" opacity="0.12"/>
+      <circle cx="326" cy="228" r="10" fill="#2E1065" opacity="0.10"/>
+      <circle cx="218" cy="318" r="12" fill="#2E1065" opacity="0.10"/>
+      <g transform="translate(256 258) rotate(-24)">
+        <path d="M-188 0a188 50 0 0 0 376 0" fill="none" stroke="url(#ring)" stroke-width="6" opacity="1"/>
+        <path d="M-210 0a210 58 0 0 0 420 0" fill="none" stroke="url(#ring2)" stroke-width="2.5"/>
+        <circle cx="150" cy="36" r="8" fill="#F5F3FF" filter="url(#glow)"/>
+        <circle cx="150" cy="36" r="4.5" fill="#FFFFFF"/>
+      </g>
+      <circle cx="414" cy="156" r="5" fill="#FFFFFF" opacity="0.18"/>
+      <circle cx="414" cy="156" r="2.5" fill="#FFFFFF" opacity="0.85"/>
+    </g>
+
+    <rect x="88" y="64" width="272" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="112" cy="83" r="4.5" fill="#A78BFA"/>
+    <text x="128" y="88" fill="#DDD6FE" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">UNOFFICIAL NEBULA CLIENT</text>
+
+    <text x="84" y="206" fill="#FFFFFF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="100" font-weight="800" letter-spacing="-2.5">Better Nebula</text>
+    <text x="90" y="258" fill="#C4B5FD" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500">A more polished cloud gaming experience.</text>
+
+    <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+      <rect x="90" y="304" width="140" height="34" rx="17" fill="url(#pill)"/>
+      <text x="160" y="326" fill="#FFFFFF" text-anchor="middle">Windows 9.4.0</text>
+      <rect x="240" y="304" width="152" height="34" rx="17" fill="url(#pill)"/>
+      <text x="316" y="326" fill="#FFFFFF" text-anchor="middle">Android 0.31.0</text>
+      <rect x="402" y="304" width="136" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+      <text x="470" y="326" fill="#DDD6FE" text-anchor="middle">Release soon</text>
+    </g>
+
+    <text x="1192" y="384" fill="#A5B4FC" fill-opacity="0.75" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="end">github.com/Nerdiolar/Better-Nebula</text>
+  </g>
+  <rect x="1" y="1" width="1278" height="418" rx="31" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
 </svg>
